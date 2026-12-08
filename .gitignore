@@ -1,0 +1,8 @@
+# Dependencies
+/node_modules
+
+# Data
+/data
+
+# Environment Files
+.env
